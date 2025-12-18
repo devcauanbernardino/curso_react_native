@@ -1,0 +1,19 @@
+{
+	"Componente Funcional": {
+		"scope": "javascript,typescript",
+		"prefix": "compfunc",
+		"body": [
+			"import React from 'react'",
+			"import { Text} from 'react-native'",
+			"import estilo from './estilo'",
+			"",
+			"export default props => {",
+			"   return (",
+			"      <Text style={estilo.txtG}>$1</Text>",
+			"   )",
+			"}",
+			"$2"
+		],
+		"description": "Log output to console"
+	}
+}
